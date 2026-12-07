@@ -1,0 +1,736 @@
+    1  cd ..
+    2  cd docker-yo*
+    3  clear
+    4  ls
+    5  nano dockerfile
+    6  ls
+    7  cat doc*
+    8  nano d*
+    9  docker build -t ur-bash .
+   10  docker run -t ur-bash
+   11  docker run --name ur-bash-container ur-bash
+   12  cat dock*
+   13  c;ear
+   14  clear
+   15  cat docker*
+   16  clear
+   17  nano dockerfile
+   18  docker build -t ur-bash .
+   19  docker run -t ur-bash
+   20  cat ur*
+   21  docker run -t ur-bash
+   22  docker images
+   23  clear
+   24  cd ..
+   25  ls
+   26  cd docker-py2*
+   27  ls
+   28  cat d*
+   29  docker build -t py2test
+   30  docker build -t py2test .
+   31  docker run -t py2test
+   32  cd ..
+   33  clear
+   34  cd docker-py3*
+   35  ls
+   36  cd ..
+   37  cd docker-py2*
+   38  ls
+   39  cat d*
+   40  cd ..
+   41  clear
+   42  cd docker-py3*
+   43  nano dockerfile
+   44  cd ..
+   45  cd docker-py2*
+   46  cat d*
+   47  cd ..
+   48  cd docker-py3*
+   49  clear
+   50  nano dockerfile
+   51  ls
+   52  docker build -t py3test
+   53  docker build -t py3test .
+   54  docker run -t py3test
+   55  docker images
+   56  clear
+   57  ls
+   58  docker ps -a
+   59  cd dev*/week10
+   60  ls
+   61  docker images
+   62  docker run -it fedora bash
+   63  docker run -it debian bash
+   64  clear
+   65  docker images
+   66  docker -s -a
+   67  docker ps -a
+   68  ls
+   69  cd da*
+   70  ls
+   71  mkdir week9
+   72  cd week9
+   73  clear
+   74  docker run --name cassandra-lab -p 9042:9042 -d cassandra:lates
+   75  docker run -t 
+   76  docker run --name cassandra-lab -p 9042:9042 -d cassandra:latesdocker run
+   77  docker run --name cassandra-lab -p 9042:9042 -d cassandra:latest
+   78  docker ps -a
+   79  clear
+   80  docker exec -it cassandra-lab cqlsh
+   81  ls
+   82  docker ps
+   83  docker exec -it cassandra-lab cqlsh
+   84  docker rm -f cassandra-lab
+   85  docker ps -a
+   86  docker ps
+   87  ls
+   88  cd da*
+   89  ls
+   90  mongosh --version
+   91  mkdir ca2
+   92  cd ca2
+   93  clear
+   94  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --password TDPJRxDY1Lbq7FhA
+   95  ifconfig
+   96  curl -s ifconfig.me
+   97  ls
+   98  clear
+   99  mongosh --version
+  100  mongosh "<your-connection-string>" --username ishaanashanavas853_db_user --eval "db.runCommand({ ping: 1 })"
+  101  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --eval "db.runCommand({ ping: 1 })"
+  102  mkdir create.js
+  103  nano create.js
+  104  cat cr*
+  105  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 01_create.js
+  106  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file create.js
+  107  nano 01_create.js
+  108  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file create.js
+  109  ls -la
+  110  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 01_create.js
+  111  cleaer
+  112  clear
+  113  nano 02_insert.js
+  114  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 02_insert.js
+  115  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user
+  116  nano 04_transactions.js
+  117  nano 05_explain.js
+  118  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/"   --apiVersion 1   --username YOUR_USERNAME   --file 04_transaction.js
+  119  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/"   --apiVersion 1   --username YOUR_USERNAME   --file 05_explain.js
+  120  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 04_*.js
+  121  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 05_*.js
+  122  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 01_create.js
+  123  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 02_insert.js
+  124  nano 03_queries.js
+  125  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 03_queries.js
+  126  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 04_*.js
+  127  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 05_*.js
+  128  clear
+  129  ls
+  130  cd da*
+  131  cd c*
+  132  cat 01*
+  133  ls
+  134  cd da*ca*
+  135  cd da*/ca*
+  136  ls
+  137  cd da*/ca*
+  138  ls
+  139  clear
+  140  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user
+  141  curl -s ifconfig.me
+  142  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user
+  143  cat 02*
+  144  cat 01*
+  145  cd da*/ca*
+  146  ls
+  147  cat 01*
+  148  cat 02*
+  149  cat 03*
+  150  cls
+  151  clear
+  152  ls
+  153  cat 01*
+  154  clear
+  155  cat 01*
+  156  clear
+  157  cat 02*
+  158  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user
+  159  ifconfig.me
+  160  clear
+  161  curl -s ifconfig.me
+  162  curl -s ifconfig.me
+  163  mongosh "mongodg+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanshanavas853_db_user
+  164  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanshanavas853_db_user
+  165  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user
+  166  cd da*/c*
+  167  cat 05*
+  168  clear
+  169  ls
+  170  cat 04*
+  171  cs da*/ca*
+  172  cd DA*/C*
+  173  cd da*/ca*
+  174  cat insert
+  175  cat 01*
+  176  ls
+  177  del 0*
+  178  rm 0*
+  179  ls
+  180  cat 01*
+  181  clear
+  182  ls
+  183  cd ..
+  184  ls
+  185  cd rmdir ca2database
+  186  rmdir ca2database 
+  187  rm -rf ca2database
+  188  cd c*
+  189  ls
+  190  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 01*.js
+  191  curl -s ifconfig.me
+  192  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 01*.js
+  193  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 02*.js
+  194  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 03*.js
+  195  cat 01*
+  196  clear
+  197  cat 02*
+  198  clear
+  199  cat 03*
+  200  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user
+  201  ser_name: { $first: "$user.name" },
+  202  clear
+  203  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user
+  204  mongosh --version
+  205  cleaer
+  206  clear
+  207  ls
+  208  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 01*.js
+  209  cat 01*
+  210  clear
+  211  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 02*.js
+  212  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user
+  213  clear
+  214  ls
+  215  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 01*.js
+  216  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 02*.js
+  217  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user
+  218  clear
+  219  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 01*.js
+  220  mongosh "mongodb+srv://cluster0.ntgwlsz.mongodb.net/" --apiVersion 1 --username ishaanashanavas853_db_user --file 02*.js
+  221  ls
+  222  cd dev*
+  223  git stauts
+  224  git status
+  225  mkdir week11
+  226  ls
+  227  cd week11
+  228  git clone git@github.com:IshaanShanavas/lab11.git
+  229  ls
+  230  cd lab11
+  231  nano index.html
+  232  git add .
+  233  git commit -m "index page"
+  234  git push origin main
+  235  git status
+  236  clear
+  237  mkdir -p .github/workflows
+  238  ls
+  239  nano .github/workflows/cicd.yml
+  240  mkdir ish
+  241  mv ish ../
+  242  ls
+  243  cd ..
+  244  ls
+  245  cd lab11
+  246  mv ../ish ./
+  247  ls
+  248  nano .github/workflows/cicd.yml
+  249  clear
+  250  git add .
+  251  git commit -m "cicd v1"
+  252  git add origin main
+  253  ls
+  254  git status
+  255  clear
+  256  git push origin main
+  257  clear
+  258  nano *html
+  259  git add .
+  260  git commit -m "cicd v2"
+  261  git push origin main
+  262  nano *html
+  263  git add .
+  264  git commit -m "cicd v3"
+  265  git push origin main
+  266  nano *html
+  267  git add .
+  268  git commit -m "cicd v3"
+  269  git push origin main
+  270  clear
+  271  nano .github/workflows/cicd.yml
+  272  nano .github/workflows/bash-ci.yml
+  273  clear
+  274  git add .
+  275  git commit -m "added paths"
+  276  git push origin main
+  277  nano hello.sh
+  278  git add ,
+  279  git add . 
+  280  git commit -m 'bash file v1'
+  281  git push origin main
+  282  nano *html
+  283  nano *sh
+  284  git add .
+  285  git commit -m "edited both files"
+  286  git push origin main
+  287  mkdir cat
+  288  cd cat
+  289  nano count1.sh
+  290  nano c*
+  291  nano count2.sh
+  292  bash count1*
+  293  ls
+  294  bash c*
+  295  mv c* count1.sh
+  296  nano count1.sh
+  297  ls
+  298  mv c* count1.sh
+  299  clear
+  300  ls
+  301  nano count1*
+  302  bash count1.sh
+  303  cat count2*
+  304  clear
+  305  bahs count2*
+  306  bashs count2*
+  307  bash count2*
+  308  bash count1.sh
+  309  clear
+  310  cat count1*
+  311  nano count1*
+  312  bash count1.sh
+  313  cd ..
+  314  rm -rf cat
+  315  ls
+  316  cd dev
+  317  cd de*
+  318  ls
+  319  mkdir practice
+  320  cd practice
+  321  CLEAR
+  322  CLS
+  323  clear
+  324  gh auth status
+  325  gh repo create /lab9 -- public --clone
+  326  gh repo create lab9 --public --clone
+  327  git clone git@github.com:Ishaanshanavas/lab9.git
+  328  cd lab9
+  329  clear
+  330  gh label create EPIC --description "epic trackickig issues"
+  331  gh issue create --title "do lab9" --label "EPIC" --body "track all lab 9 tasks"
+  332  gh issue create --title "create validate-data script" --label "enhancement" --body "validation"
+  333  gh issue create --title "create yaml test script" --label "enhancement" --assignee "@me" --body "Create .github/workflows/basictests.yml to run 3 tests"
+  334  nano validate-script.sh
+  335  bash v*
+  336  bash v* "Ishan" "123"
+  337  cat v*
+  338  clear
+  339  nano v*
+  340  bash v* Ishaan 7
+  341  bash v* "Ishaan" "123"
+  342  chmod x+ v*
+  343  chmod +x v*
+  344  bash v* "Ishaan" "123"
+  345  nano v*
+  346  bash v* "Ishaan" "123"
+  347  git add .
+  348  git commit -m "fixes #2"
+  349  git push origin main
+  350  clear
+  351  nano .github/worflows/basictests.yml
+  352  nano .github/workflows/basictests.yml
+  353  mkdir -p .github/worflows
+  354  nano .github/workflows/basictests.yml
+  355  ls
+  356  mkdir -p .github/workflows
+  357  nano .github/workflows/basictests.yml
+  358  git add
+  359  git add .
+  360  git commit -m "fixes #3"
+  361  git push origin main
+  362  nano .github/workflows/basictests.yml
+  363  clear
+  364  cd ..
+  365  ls
+  366  mkdir constainer
+  367  cd con*
+  368  ls
+  369  tar xvf d*
+  370  ls
+  371  clear
+  372  ls
+  373  cd docker-bash
+  374  ls
+  375  cat dockerfile
+  376  clear
+  377  docker build -t bash .
+  378  ls
+  379  docker run -t bash
+  380  cd ..
+  381  ls
+  382  cd docker-yo*
+  383  ls
+  384  clear
+  385  ls
+  386  nano dockerfile
+  387  docker build -t bash .
+  388  docker run -t bash
+  389  cd ..
+  390  ls
+  391  cd docker-py2*
+  392  clear
+  393  ls
+  394  cat docker
+  395  cat doc*
+  396  clear
+  397  cat doc*
+  398  docker build -t py2 .
+  399  docker run -t py2
+  400  clear
+  401  docke rimages
+  402  docker images
+  403  cd ..
+  404  ccd docker-py3*
+  405  cd docker-py3*
+  406  ls
+  407  nano dockerfile
+  408  docker build -t py3
+  409  docker build -t py3 .
+  410  docker run -t py3
+  411  clear
+  412  ls
+  413  cat docke*
+  414  nano d*
+  415  docker build -t py3 .
+  416  docker run -t py3
+  417  clear
+  418  docker images
+  419  docker ps -a
+  420  clear
+  421  ls
+  422  cd ..
+  423  ls
+  424  cd docker-you*
+  425  ls
+  426  clear
+  427  docker run -it ubunt basg
+  428  cd practice
+  429  docker run -it febian
+  430  docker run -it febian bash
+  431  docker images
+  432  clear
+  433  cd de*/p*
+  434  clear
+  435  ls
+  436  gh repo create lab9practice --public --clone
+  437  ls
+  438  cd lab9p*
+  439  clear
+  440  gh auth status
+  441  git status
+  442  git switch main
+  443  git branch -m master main
+  444  git push origin main
+  445  git push -u origin main
+  446  clear
+  447  git status
+  448  git branch
+  449  git branch -a
+  450  git fetch -all
+  451  git fetch --all
+  452  clear
+  453  ls
+  454  nano validate-data.sh
+  455  chmod +x v*
+  456  bash v* "Ishaan" "123"
+  457  bash v* "Ishaan" "127327327873247"
+  458  bash v* "Ishaanasdasdasdasdasd" "1273273"
+  459  bash v* "Ishaanasdasdasdasdasd" "1273273123123123123"
+  460  bash v* "Ishaan" "123"
+  461  clear
+  462  mkdir -p .github/workflows
+  463  nano .github/workflows/basictests.yml
+  464  git add .
+  465  git commit
+  466  git commit -m "new"
+  467  git push origin main
+  468  nano .github/workflows/basictests.yml
+  469  git add .
+  470  git commit -m "new"
+  471  nano .github/workflows/basictests.yml
+  472  git push origin main
+  473  nano v*
+  474  git add .
+  475  git commit -m "new"
+  476  git push origin main
+  477  clear
+  478  nano v
+  479  nano v*
+  480  nano .github/workflows/basictests.yml
+  481  git add .
+  482  git commit -m "new4"
+  483  git push origin main
+  484  gh run list
+  485  gh run view --log
+  486  ls -a
+  487  ls -a .github
+  488  cat v*
+  489  nano v*
+  490  clear
+  491  git add ,
+  492  git add . 
+  493  git commit -m "brand"
+  494  git push -u origin main
+  495  bash v* Ish 123
+  496  gh api help
+  497  gh api /?
+  498  gh help[
+  499  gh api help
+  500  gh api --help
+  501  cd de*/p*
+  502  clear
+  503  gh repo create practicelab9 --private --clone
+  504  cd p*
+  505  nano validate-data.sh
+  506  chmod +x v*
+  507  bash v* ish 123
+  508  bash v* ish 123123123
+  509  bash v* ish 1231231232
+  510  bash v* ish 1231231232123123
+  511  bash v* ishaanshanavasggsgs  123
+  512  clear
+  513  mkdir -p .github/workflows
+  514  nano .github/workflows/basictests.yml
+  515  git add .
+  516  git commit -m "v1"
+  517  git branch -m master main
+  518  git status
+  519  git commit om 'v1'
+  520  git commit -m 'v1'
+  521  git add .
+  522  git commit -m 'v1'
+  523  git push origin main
+  524  clear
+  525  cat v*
+  526  ls -R .github; git status -s; git log --oneline -3; grep -n "pearseT" -A8 .github/workflows/basictests.yml
+  527  sed -i '/pearseT/,$ s/== "PASS"/== "FAIL"/' .github/workflows/basictests.yml
+  528  grep -n "pearseT" -A5 .github/workflows/basictests.yml
+  529  git add . && git commit -m "Fix test 3 expectation" && git push origin main
+  530  clear
+  531  git checkout -b test
+  532  ls
+  533  nano valida*
+  534  git add .
+  535  git commit -m "test"
+  536  git push origin test
+  537  ls
+  538  cd ..
+  539  rm -rf practice*
+  540  ls
+  541  gh auth status || gh auth login
+  542  clear
+  543  gh repo create lab9 --public --clone
+  544  rm -rf lab9
+  545  git clone git@github.com:IshaanShanavas/lab9.git
+  546  cd lab9
+  547  ls
+  548  gh label create EPIC --color B60205
+  549  gh issue create --title "do lab9" --label EPIC --assignee @me --body "epic"
+  550  gh issue create --title "create validate-data script" --label enhancement --assignee @me --body "enhancement"
+  551  clear
+  552  nano validate-data.sh
+  553  chmod +x validate-data.sh
+  554  ./validate-data.sh "pearse mccarthy" "0831122334"
+  555  ./validate-data.sh "pearse mccarthy" "08311223344"
+  556  ./validate-data.sh "pearseT mccarthy" "0831122334"
+  557  ./validate-data.sh "pearse mccarthy" "08311223344"
+  558  mkdir -p .github/workflows
+  559  nano .github/workflows/basictests.yml
+  560  git add .
+  561  git commit -m "v1"
+  562  git status
+  563  git push origin main
+  564  nano .github/workflows/basictests.yml
+  565  git add .
+  566  git commit -m "v1"
+  567  git push origin main
+  568  CLEAR
+  569  clear
+  570  gh issue create --title "create project view" --label enhancement --assignee @me --body "enhancement"
+  571  gh auth refresh -s project,read:project
+  572  gh project create --owner @me --title lab9
+  573  gh project list --owner @me
+  574  gh project link <number> --owner @me --repo lab9
+  575  clear
+  576  git checkout -b test
+  577  nano validate*
+  578  nano .github/workflows/basictests.yml
+  579  git add .
+  580  git commit -m "test"
+  581  git push origin test
+  582  git switch main
+  583  git merge test
+  584  git add .
+  585  git commit -m "merge"
+  586  git push origin main
+  587  cd ..
+  588  git clone git@github.com:IshaanShanavas/lab11-practice.git
+  589  cd lab11*
+  590  clear
+  591  nano index.html
+  592  mkdir -p .github/workflows
+  593  nano .github/workflows/cicd.yml
+  594  git add .
+  595  git status
+  596  git commit -m "v1"
+  597  git push origin main
+  598  nano hello.sh
+  599  nano .github/workflows/basic-ci.yml
+  600  nano i*
+  601  git add .
+  602  git commit -m "v3"
+  603  git push origin main
+  604  git status
+  605  gh auth status
+  606  cd ../..
+  607  ls
+  608  mkdir ca2
+  609  cd ca2
+  610  clear
+  611  ls
+  612  clear
+  613  git --help
+  614  echo 'hello' > a.txt
+  615  ls
+  616  mv a* ../
+  617  ls
+  618  cd ..
+  619  ls
+  620  cd ca2]
+  621  cd ca2
+  622  mv ../a* ./
+  623  ls
+  624  rm a*
+  625  clear
+  626  man ls
+  627  sudo apt install manpages-dev manpages-posix-dev
+  628  ls
+  629  man ls
+  630  man bash
+  631  clear
+  632  git clone git@github:pearse1104/DevOpsCA2q1.git
+  633  git clone git@github:pearse1104/devopsCA2q1.git
+  634  git clone https://github.com/pearse1104/devopsCA2q1.git
+  635  ls
+  636  cd d*
+  637  ls
+  638  gh repo create DevOpsCA2q1 --public --clone
+  639  cd De*
+  640  ../cicd.yml ./
+  641  ls
+  642  mv ../cicd.yml ./
+  643  mv ../index.html ./
+  644  ls
+  645  clear
+  646  ls
+  647  mkdir -p .github/workflows
+  648  mv cicd.yml .github/workflows/cicd.yml
+  649  ls
+  650  cat in*
+  651  nano in*
+  652  nano .github/workflows/cicd.yml
+  653  git add .
+  654  git commit -m "v1"
+  655  git branch -m master main
+  656  git push origin main
+  657  clear
+  658  whoami > Me.txt
+  659  history > History.txt
+  660  cat M*
+  661  nano h*
+  662  ls
+  663  rm h*
+  664  ls
+  665  nano H*
+  666  git add .
+  667  git commit -m "cmd history"
+  668  git push origin main
+  669  git status
+  670  cd ..
+  671  clear
+  672  git clone 
+  673  cd ..
+  674  clear
+  675  ls
+  676  git clone https://pearse1104/devopsCA2q2.git
+  677  git clone https://github.com/pearse1104/devopsCA2q2.git
+  678  clear
+  679  l
+  680  ls
+  681  cd *2
+  682  ls
+  683  gh repo create DevOpsCA2q2 --public --clone
+  684  ls
+  685  cd Dev*
+  686  mv ../ind* ./
+  687  mv ../b* ./
+  688  mv ../h* ./
+  689  ls
+  690  clear
+  691  ls
+  692  git status
+  693  git branch -m master main
+  694  git status
+  695  clear
+  696  ls
+  697  mkdir -p .github/workflows
+  698  mv bash* .github/workflows/bash-ci.yml
+  699  ls
+  700  nano index.html
+  701  nano h*
+  702  nano index.html
+  703  nano .github/workflow/bash*
+  704  nano .github/workflows/bash*
+  705  nano h*
+  706  chmod +x h*
+  707  bash h*
+  708  git add .
+  709  git commit -m "v1"
+  710  git push origin main
+  711  nano h*
+  712  git add .
+  713  git commit -m "v1-updated"
+  714  git push origin main
+  715  nano .github/workflows/bash*
+  716  git checkout -b BASH-CI
+  717  clear
+  718  nano h*
+  719  git add .
+  720  git commit -m "bash-ci"
+  721  git push origin BASH-CI
+  722  git switch -b main
+  723  git switch  main
+  724  git status
+  725  git merge BASH-CI
+  726  git status
+  727  git push origin main
+  728  clear
+  729  git pull
+  730  nano h*
+  731  git add .
+  732  git commit -m "main branch"
+  733  git push origin main
+  734  whoami > Me.txt
+  735  cat M*
+  736  history > History.txt
