@@ -1,4 +1,4 @@
 #!/bin/bash
 
-echo  "bash: ca2 bash CD AI from Pearse"
+echo  "bash: but now on main ca2 bash CD AI from Pearse"
 
