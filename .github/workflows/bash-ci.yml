@@ -2,7 +2,7 @@ name: devops ca2
 on:
   push:
     branches:
-      - main
+      - BASH-CI
     paths:
       - '**.sh'
 permissions:
